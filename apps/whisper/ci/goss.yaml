@@ -1,0 +1,12 @@
+command:
+  uid-is-1000:
+    exec: "id -u"
+    exit-status: 0
+    stdout: ["1000"]
+  gid-is-1000:
+    exec: "id -g"
+    exit-status: 0
+    stdout: ["1000"]
+  model-cache-is-writable:
+    exec: "test -w /home/whisper/.cache"
+    exit-status: 0
