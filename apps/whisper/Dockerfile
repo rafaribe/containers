@@ -11,3 +11,5 @@ RUN mkdir -p /home/whisper/.cache && \
     chown -R 1000:1000 /home/whisper
 
 USER 1000:1000
+
+LABEL org.opencontainers.image.source="https://github.com/rafaribe/containers"
