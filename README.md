@@ -60,6 +60,7 @@ Tags here are **not** immutable by themselves. Pin to the sha256 digest for a tr
 | [paperless-ai](https://github.com/rafaribe/containers/pkgs/container/paperless-ai) | `stable` | `ghcr.io/rafaribe/paperless-ai` |
 | [qbittorrent](https://github.com/rafaribe/containers/pkgs/container/qbittorrent) | `stable` | `ghcr.io/rafaribe/qbittorrent` |
 | [qbittorrent-beta](https://github.com/rafaribe/containers/pkgs/container/qbittorrent-beta) | `beta` | `ghcr.io/rafaribe/qbittorrent-beta` |
+| [whisper](https://github.com/rafaribe/containers/pkgs/container/whisper) | `stable` | `ghcr.io/rafaribe/whisper` |
 
 
 ## Usage
