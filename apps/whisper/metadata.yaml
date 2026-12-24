@@ -1,5 +1,5 @@
 ---
-app: whisper-nonroot
+app: whisper
 semver: true
 channels:
   - name: stable
